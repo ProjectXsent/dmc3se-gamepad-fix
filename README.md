@@ -1,4 +1,4 @@
-# DMC3Input
+# DMC3SE Gamepad Fix
 
 A `dinput8.dll` proxy for Devil May Cry 3 Special Edition. 
 
